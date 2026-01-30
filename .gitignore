@@ -1,0 +1,12 @@
+# Environment
+.env
+
+# Generated output
+out/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
